@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SSD Photo Vault — Direct Hardware Photo & Video Archival for iOS & Mac</title>
+  <title>SSD Photo Vault — Direct Hardware Photo & Video Archival for iPhone & iPad</title>
   <meta name="description" content="Export and archive full-resolution photos, 4K ProRes videos, and Live Photos directly to external USB-C SSDs with SHA-256 integrity verification. 100% private, zero cloud.">
   <link rel="icon" type="image/png" href="app-icon.png">
   <style>
@@ -243,9 +243,9 @@
         </div>
 
         <div class="card">
-          <div class="card-icon icon-blue">🧠</div>
-          <h3>On-Device Neural Engine Curation</h3>
-          <p>Harness your device's Apple Neural Engine to detect blurry shots and burst duplicate sequences right on your phone before transfer, saving precious drive space.</p>
+          <div class="card-icon icon-blue">🎛️</div>
+          <h3>Smart On-Device Curation</h3>
+          <p>Filter out screenshots, deduplicate unpicked Apple Camera Burst frames, and isolate heavy ProRAW & 4K ProRes media on-device using PhotoKit metadata.</p>
         </div>
 
         <div class="card">
@@ -256,8 +256,8 @@
 
         <div class="card">
           <div class="card-icon icon-amber">🔒</div>
-          <h3>Zero Cloud Architecture</h3>
-          <p>Your photos never pass through any cloud servers, telemetry trackers, or external APIs. The app functions 100% offline in Airplane Mode.</p>
+          <h3>Zero Developer Servers</h3>
+          <p>Your photos never pass through developer servers, telemetry trackers, or external cloud storage. Core archiving works offline in Airplane Mode, while optional iCloud downloads and Apple place-name geocoding use standard Apple services when online.</p>
         </div>
       </div>
     </section>
@@ -279,7 +279,7 @@
       <div class="faq-item">
         <div class="faq-q">Does SSD Photo Vault alter or delete photos from Apple Photos?</div>
         <div class="faq-a">
-          Never. SSD Photo Vault operates with strictly read-only PhotoKit access. It never deletes, overwrites, modifies, or compresses any media in your original library.
+          Exporting is strictly non-destructive—it never deletes, overwrites, modifies, or compresses any media in your original library. Read-write Photos permission is used only when you explicitly invoke optional Space Reclamation (which triggers native iOS deletion confirmation) or restore archived photos back into Apple Photos.
         </div>
       </div>
 

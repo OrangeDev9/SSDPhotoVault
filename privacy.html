@@ -57,26 +57,26 @@
     </header>
 
     <h1>Privacy Policy</h1>
-    <p class="lead">Last updated: October 30, 2026. Built under Apple's core principle that privacy is a fundamental human right.</p>
+    <p class="lead">Last updated: December 3, 2026. Built under Apple's core principle that privacy is a fundamental human right.</p>
 
     <div class="card">
       <h2>1. Zero Telemetry & Zero Data Collection</h2>
-      <p>SSD Photo Vault does NOT collect, transmit, store, or sell any personal data, analytics, diagnostics, location history, or photos. We have no user accounts, no login portals, and no remote servers.</p>
+      <p>SSD Photo Vault does NOT collect, transmit, store, or sell any personal data, analytics, diagnostics, location history, or photos. We have no user accounts, no login portals, and no developer servers.</p>
     </div>
 
     <div class="card">
-      <h2>2. Direct Storage Routing (No Cloud Storage)</h2>
-      <p>When you export photos and videos, the data streams directly from your local Apple Photos library directly into your chosen external storage device (SSD, flash drive, or local folder). Data is never routed through proxies, cloud staging, or third-party servers.</p>
+      <h2>2. Direct Storage Routing (No Developer Cloud Storage)</h2>
+      <p>When you export photos and videos, the data streams directly from your Apple Photos library into your chosen external storage device (SSD, flash drive, or local folder). Data is never routed through developer proxies, cloud staging, or third-party servers.</p>
     </div>
 
     <div class="card">
-      <h2>3. 100% On-Device Apple Neural Engine Intelligence</h2>
-      <p>All smart curation (blur detection, duplicate removal, and chronological grouping) executes entirely on your device's Apple Neural Engine. No cloud AI services are ever contacted.</p>
+      <h2>3. On-Device Curation & Apple System Services</h2>
+      <p>Smart curation (screenshot filtering, Camera Burst deduplication, and heavy-media isolation) runs locally on your device using PhotoKit metadata, with zero developer servers or third-party AI APIs. Core archiving works offline in Airplane Mode. When online, optional iCloud original downloads, Apple CoreLocation place-name geocoding (to name event folders), and App Store purchases use standard Apple system services.</p>
     </div>
 
     <div class="card">
-      <h2>4. Non-Destructive Read-Only PhotoKit Access</h2>
-      <p>SSD Photo Vault requests read-only authorization to extract original image and video bytes. It never modifies, compresses, overwrites, or deletes files in your device's photo library.</p>
+      <h2>4. Non-Destructive Archiving & Optional User-Confirmed Actions</h2>
+      <p>During export, SSD Photo Vault is strictly non-destructive: it extracts original image and video bytes without modifying, compressing, or overwriting files in your library. Read-write Photos authorization is requested solely so you can optionally invoke user-confirmed Space Reclamation (using native iOS deletion prompts) or restore vaulted photos back into Apple Photos.</p>
     </div>
 
     <div class="card">
@@ -85,6 +85,9 @@
         <li><strong>NSPrivacyTracking:</strong> false (We never track users across third-party apps or websites).</li>
         <li><strong>NSPrivacyTrackingDomains:</strong> Empty list.</li>
         <li><strong>NSPrivacyCollectedDataTypes:</strong> Empty list (Zero data categories collected).</li>
+        <li><strong>NSPrivacyAccessedAPICategoryDiskSpace (85F4.1, E174.1):</strong> Displays and verifies available destination storage capacity before transfers.</li>
+        <li><strong>NSPrivacyAccessedAPICategoryFileTimestamp (3B52.1, C617.1):</strong> Preserves original file dates on user-selected external drives and temporary staging files.</li>
+        <li><strong>NSPrivacyAccessedAPICategoryUserDefaults (CA92.1):</strong> Stores your security-scoped drive bookmark and backup reminder preferences locally.</li>
       </ul>
     </div>
 
